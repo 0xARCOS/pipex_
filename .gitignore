@@ -7,3 +7,6 @@ pipex
 # Temporary test files
 /tmp/pipex_out*
 /tmp/expected_out*
+
+# Salida generada al probar
+outfile
